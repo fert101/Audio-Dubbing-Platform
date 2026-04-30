@@ -1,0 +1,14 @@
+ffmpeg-python
+noisereduce
+soundfile
+numpy
+pyannote.audio
+openai-whisper
+deep-translator
+requests
+torch
+torchaudio
+streamlit
+pydub
+librosa
+python-dotenv

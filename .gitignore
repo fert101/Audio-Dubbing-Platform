@@ -1,0 +1,23 @@
+# API Keys - never commit these!
+.env
+config.py
+
+# Output files
+output/
+input/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Temp files
+*.tmp
+temp_segment.wav
+
+# OS
+.DS_Store
+Thumbs.db
