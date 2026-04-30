@@ -1,19 +1,13 @@
 from pyannote.audio import Pipeline
 
 def diarize_audio(input_file, hf_token):
-    """
-    Identifies speakers from the given audio file with respective timestamps
-    """
     print(f"[Diarization] Identifying speakers in: {input_file}")
 
-    
-    """ Load pretrained pyannote diarization model """
     pipeline = Pipeline.from_pretrained(
-        "pyannote/speaker-diarization",
-        use_auth_token=hf_token  
+        "pyannote/speaker-diarization-3.1",
+        use_auth_token=hf_token
     )
 
-    
     diarization = pipeline(input_file)
 
     segments = []
